@@ -44,7 +44,6 @@ public class OnlineReservationSystem {
         }
     }
 
-    // ================= LOAD TRAIN DATA =================
     static void loadTrains() throws Exception {
         BufferedReader br = new BufferedReader(new FileReader("trains.txt"));
         String line;
@@ -55,7 +54,6 @@ public class OnlineReservationSystem {
         br.close();
     }
 
-    // ================= REGISTER =================
     static void registerUser() throws Exception {
         System.out.print("Enter Username: ");
         String username = sc.nextLine();
@@ -70,7 +68,6 @@ public class OnlineReservationSystem {
         System.out.println("Registration Successful!");
     }
 
-    // ================= LOGIN =================
     static boolean loginUser() throws Exception {
         System.out.print("Enter Username: ");
         String username = sc.nextLine();
@@ -94,7 +91,6 @@ public class OnlineReservationSystem {
         return false;
     }
 
-    // ================= PASSWORD MASKING =================
     static String maskPassword(String prompt) {
         Console console = System.console();
         if (console != null) {
@@ -106,7 +102,6 @@ public class OnlineReservationSystem {
         }
     }
 
-    // ================= USER MENU =================
     static void userMenu() throws Exception {
         while (true) {
             System.out.println("\n1. Make Reservation");
@@ -129,7 +124,6 @@ public class OnlineReservationSystem {
         }
     }
 
-    // ================= MAKE RESERVATION =================
     static void makeReservation() throws Exception {
 
         System.out.print("Enter Name: ");
@@ -174,7 +168,6 @@ public class OnlineReservationSystem {
         System.out.println("Reservation Successful! Your PNR: " + pnr);
     }
 
-    // ================= CANCEL =================
     static void cancelReservation() throws Exception {
         System.out.print("Enter PNR: ");
         String pnr = sc.nextLine();
